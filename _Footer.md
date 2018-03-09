@@ -1,0 +1,10 @@
+### 关于交流与沟通
+1. 提问与回答
+    - 所有资料都来自于我们的[github](/dantezhao/data-group),大家可以在github上面以issues的方式提问和回答
+    - 我们会定期摘选一部分来推送到DataTalk周刊中
+2. 博客推荐
+    - 大家可以在[这里](/dantezhao/data-group/issues/6)提交你们的推荐博客，我们会进行审核并更新到项目首页当中
+3. 加入茶水间
+    - 参见README
+4. 加入煮茶室
+    - 暂无开放计划
